@@ -22,7 +22,7 @@
       daniel.chavez@kcl.ac.uk
     </td>
     <td>
-![image](https://github.com/user-attachments/assets/3b0acb55-f88d-4385-a3c1-40302049f687)
+      <img src="https://github.com/user-attachments/assets/3b0acb55-f88d-4385-a3c1-40302049f687">
     </td>
   </tr>
 </table>
