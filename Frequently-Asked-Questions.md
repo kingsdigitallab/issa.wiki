@@ -1,32 +1,3 @@
-<table>
-  <colgroup>
-    <col style="width: 20%" />
-    <col style="width: 19%" />
-    <col style="width: 39%" />
-    <col style="width: 20%" />
-  </colgroup>
-  <tr class="header">
-    <td>
-      Faculty of Arts & Humanities<br>
-      Strand Campus
-    </td>
-    <td>
-      <strong>Dr Daniel Chávez Heras</strong><br>
-      <strong>Lecturer in Digital Culture and Creative Computing</strong><br>
-    </td>
-    <td>
-      Chesham Building<br>
-      Strand Campus<br>
-      London WC2R 2LS<br>
-      Telephone +44 (0)20 7848 6261<br>
-      daniel.chavez@kcl.ac.uk
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/3b0acb55-f88d-4385-a3c1-40302049f687">
-    </td>
-  </tr>
-</table>
-
 # Intelligent Systems for Screen Archives
 
 Exploring AI technologies through user-centred interaction in
@@ -34,13 +5,7 @@ audiovisual archives
 
 BFI National Lottery Innovation Challenge 2024
 
-Revision history:
-
-v0.1 ― 23 January 2025 (DCH)
-
-V0.2 ― 27 January 2025 (AC)
-
-## Frequently Asked Questions (draft)
+## Frequently Asked Questions
 
 #### What is ISSA?
 
