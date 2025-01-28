@@ -5,7 +5,6 @@ audiovisual archives
 
 BFI National Lottery Innovation Challenge 2024
 
-## Frequently Asked Questions
 
 #### What is ISSA?
 
