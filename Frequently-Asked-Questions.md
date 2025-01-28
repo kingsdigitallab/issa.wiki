@@ -1,5 +1,6 @@
 # Intelligent Systems for Screen Archives (ISSA)
-## Exploring AI technologies through user-centred interaction in
+
+Exploring AI technologies through user-centred interaction in
 audiovisual archives
 
 BFI National Lottery Innovation Challenge 2024
