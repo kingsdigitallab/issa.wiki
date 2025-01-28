@@ -1,27 +1,29 @@
 <table>
-<colgroup>
-<col style="width: 20%" />
-<col style="width: 19%" />
-<col style="width: 39%" />
-<col style="width: 20%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p>Faculty of Arts &amp; Humanities</p>
-<p>Strand Campus</p></th>
-<th><p><strong>Dr Daniel Chávez Heras</strong></p>
-<p><strong>Lecturer in Digital Culture and Creative
-Computing</strong></p></th>
-<th><p>Chesham Building</p>
-<p>Strand Campus</p>
-<p>London WC2R 2LS</p>
-<p>Telephone +44 (0)20 7848 6261</p>
-<p>daniel.chavez@kcl.ac.uk</p></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
+  <colgroup>
+    <col style="width: 20%" />
+    <col style="width: 19%" />
+    <col style="width: 39%" />
+    <col style="width: 20%" />
+  </colgroup>
+  <tr class="header">
+    <td>
+      Faculty of Arts & Humanities<br>
+      Strand Campus
+    </td>
+    <td>
+      <strong>Dr Daniel Chávez Heras</strong><br>
+      <strong>Lecturer in Digital Culture and Creative Computing</strong><br>
+    </td>
+    <td>
+      Chesham Building<br>
+      Strand Campus<br>
+      London WC2R 2LS<br>
+      Telephone +44 (0)20 7848 6261<br>
+      daniel.chavez@kcl.ac.uk
+    </td>
+    <td>
+    </td>
+  </tr>
 </table>
 
 # Intelligent Systems for Screen Archives
