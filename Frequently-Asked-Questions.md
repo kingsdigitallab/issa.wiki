@@ -1,4 +1,4 @@
-# Intelligent Systems for Screen Archives
+# Intelligent Systems for Screen Archives (ISSA)
 
 Exploring AI technologies through user-centred interaction in
 audiovisual archives
