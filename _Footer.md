@@ -1,0 +1,1 @@
+ISSA is delivered by the [Department of Digital Humanities](https://www.kcl.ac.uk/ddh) at King's College London and [King's Digital Lab](https://kdl.kcl.ac.uk/), supported by the [BFI Innovation Challenge Fund](https://www.bfi.org.uk/get-funding-support/bfi-national-lottery-innovation-challenge-fund), made possible with National Lottery funding.
