@@ -1,4 +1,5 @@
 # Intelligent Systems for Screen Archives (ISSA)
+![ISSA_web_banner_FAQ](https://github.com/user-attachments/assets/c3be7f20-a6ee-40b6-927e-afa814311d28)
 
 Exploring AI technologies through user-centred interaction in
 audiovisual archives
