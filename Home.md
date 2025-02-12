@@ -1,3 +1,3 @@
-![ISSA_web_banner](https://github.com/user-attachments/assets/c4551653-e324-4e34-9642-6cd9ba417677)
+![ISSA_web_banner_FAQ](https://github.com/user-attachments/assets/57cfa8f8-c941-4876-a883-36d040d85f13)
 
 Welcome to the issa wiki!
