@@ -7,7 +7,7 @@ In line with this objective, we drafted this tech review, which is a dedicated s
 - Potential standards, schemas, taxonomies, tools or methods that could be built on top of the DEERIN prototype  (rather than reproducing)
 - Spotting trends about what the AI landscape is likely to offer in the medium and long term for screen archives
 
-## Sections
+## Browse by sections
 0. [Existing systems and technologies used by screen archives](https://github.com/kingsdigitallab/issa/wiki/Existing-systems)
 1. [Enrichment/ETL]()
 
