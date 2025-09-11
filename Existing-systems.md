@@ -1,5 +1,3 @@
-# 0. Existing tech used by some archives
-
 ## [Cambria File Transcoder](https://www.capellasystems.net/cambria-ftc)
 
 > Closed Source (Proprietary) Software
