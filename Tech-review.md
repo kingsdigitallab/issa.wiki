@@ -1,0 +1,24 @@
+# Tech review
+## Why a tech review?
+A core objective of the ISSA project is the critical and technical asssesment of emerging Artificial Intelligence (AI) technologies. AI expanded at great speed in the last two of decades through a combination of greater processing power and, fundamentally, access to vast amounts of data which was for the most part mined from the internet. This rapid growth is scientifically and techncially exciting, but can also be very disorienting, especially given the influx of investment in this family of technolgoies. ISSA aims to provide orientation about emerging AI technologies in the screen sector, specifically for moving image archives in the UK. See the [townhall launch event](https://emckclac-my.sharepoint.com/:v:/r/personal/k1629337_kcl_ac_uk/Documents/Recordings/Intelligent%20Systems%20for%20Screen%20Archives%20(ISSA)%20Townhall-20250306_110137-Meeting%20Recording.mp4?csf=1&web=1&e=0V8JRx&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) for more information about aims, objectives, and timeline of the project.
+
+In line with this objective, we drafted this tech review, which is a dedicated survey of AI tools and methods relevant in the context of Film and Television Archives. It is not meant as an exahustive list of every AI tool or method that may have an application for archives, but rather a targeted effort to assess the potential of specific tools to serve the DEERIN prototype that is an integral part of ISSA project. The guiding prinicples to select tools or methods as part of this review were as follows:
+
+- Identify performance gaps in current models in extracting/"understanding" information from moving images relevant to screen archives or their users
+- Potential standards, schemas, taxonomies, tools or methods that could be built on top of the DEERIN prototype  (rather than reproducing)
+- Spotting trends about what the AI landscape is likely to offer in the medium and long term for screen archives
+
+## Contributing
+This review was conducted by [Geoffroy Noël](https://kdl.kcl.ac.uk/about/people/geoffroy-noel/) (Senior Research Software Engineer), and [Daniel Chávez Heras](https://www.kcl.ac.uk/people/daniel-chavez-heras) (PI), from March to September 2025 as part of the first phase of ISSA. Although the project timeline requires a cut-off point, the entries can be updated or added as needed by project partners, collaborators, sector providers and organisations. To add something to this list, please create a pull request making sure you inlcude the following:
+
+- Title
+- Link to their online home (e.g. github or arxiv), a publication (or last update) 
+- Date
+- Entry category (e.g. benchmark, algorithm, model, ...)
+- Open/closed source
+
+Optionally, for tools, you can list key/distinctive features; and for articles, one sentence highlighting the relevance to ISSA. Indicate if tool is not fully open source.
+
+# Sections
+0. [Existing systems and technologies used by screen archives](Existing-systems.md)
+1. [Enrichment/ETL](#)
