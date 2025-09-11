@@ -7,10 +7,6 @@ In line with this objective, we drafted this tech review, which is a dedicated s
 - Potential standards, schemas, taxonomies, tools or methods that could be built on top of the DEERIN prototype  (rather than reproducing)
 - Spotting trends about what the AI landscape is likely to offer in the medium and long term for screen archives
 
-## Browse by sections
-0. [Existing systems and technologies used by screen archives](https://github.com/kingsdigitallab/issa/wiki/Existing-systems)
-1. [Enrichment/ETL]()
-
 ## Contributing
 This review was conducted by [Geoffroy Noël](https://kdl.kcl.ac.uk/about/people/geoffroy-noel/) (Senior Research Software Engineer), and [Daniel Chávez Heras](https://www.kcl.ac.uk/people/daniel-chavez-heras) (PI), from March to September 2025 as part of the first phase of ISSA. Although the project timeline requires a cut-off point, the entries can be updated or added as needed by project partners, collaborators, sector providers and organisations. To add something to this list, please create a pull request making sure you inlcude the following:
 
@@ -22,4 +18,6 @@ This review was conducted by [Geoffroy Noël](https://kdl.kcl.ac.uk/about/people
 
 Optionally, for tools, you can list key/distinctive features; and for articles, one sentence highlighting the relevance to ISSA. Indicate if tool is not fully open source.
 
-
+## Browse by sections
+### 0. Existing systems and technologies used by screen archives
+### 1. Enrichment/ETL
