@@ -19,8 +19,12 @@ This review was conducted by [Geoffroy Noël](https://kdl.kcl.ac.uk/about/people
 Optionally, for tools, you can list key/distinctive features; and for articles, one sentence highlighting the relevance to ISSA. Indicate if tool is not fully open source.
 
 ## Index
-0. Existing systems and technologies used by screen archives
-
+[0. Existing systems and technologies used by screen archives](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#0-existing-systems-and-technologies-used-by-screen-archives)
+1. Enrichment/ETL
+2. Exploration
+3. Retrieval
+4. Interaction & Generative
+5. Standards
 
 ## 0. Existing systems and technologies used by screen archives
 
@@ -53,3 +57,9 @@ personalised sport content
 Agents". Real-time transcription and translation.
 
 ![](https://imagen.io/hs-fs/hubfs/SJ_website_AI/AI_1.webp?width=577&height=429&name=AI_1.webp)
+
+## 1. Enrichment/ETL
+## 2. Exploration
+## 3. Retrieval
+## 4. Interaction & Generative
+## 5. Standards
