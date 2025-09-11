@@ -20,11 +20,11 @@ Optionally, for tools, you can list key/distinctive features; and for articles, 
 
 ## Index
 [0. Existing systems and technologies used by screen archives](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#0-existing-systems-and-technologies-used-by-screen-archives)
-1. Enrichment/ETL
-2. Exploration
-3. Retrieval
-4. Interaction & Generative
-5. Standards
+1. [Enrichment/ETL](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#1-enrichmentetl)
+2. [Exploration](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#2-exploration)
+3. [Retrieval](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#3-retrieval)
+4. [Interaction & Generative](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#4-interaction--generative)
+5. [Standards](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#5-standards)
 
 ## 0. Existing systems and technologies used by screen archives
 
