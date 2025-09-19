@@ -60,16 +60,13 @@ Agents". Real-time transcription and translation.
 
 ## 1. Enrichment/ETL
 
-This page surveys recent research and open source tools that support video enrichment, segmentation, and multimodal understanding.  
-Where possible, links are provided to papers, benchmarks, and code so readers can explore implementations or replicate results.  
-Images illustrate key methods and help partners quickly identify the relevant resources.
+This page surveys recent research and open source tools that support video enrichment, segmentation, and multimodal understanding.
 
 ---
 
 ## Shot Segmentation / Shot Boundary Detection (SBD)
 
-Shot segmentation, also called shot boundary detection (SBD), is the process of dividing a video into its constituent camera shots such as cuts, dissolves, and fades.  
-Accurate SBD is a prerequisite for many downstream tasks including scene detection, video summarisation, and automated editing.
+Shot segmentation, also called shot boundary detection (SBD), is the process of dividing a video into its constituent camera shots such as cuts, dissolves, and fades. Accurate SBD is a prerequisite for many downstream tasks including scene detection, video summarisation, and automated editing.
 
 - [Camera Shot Boundary Detection – task overview](https://paperswithcode.com/task/camera-shot-boundary-detection)  
 - [Performance leaderboard](https://paperswithcode.com/sota/camera-shot-boundary-detection-on-clipshots)
@@ -102,8 +99,7 @@ A retrieval augmented generation framework that uses large language models to se
 SceneRAG refines initial ASR based boundaries with lightweight heuristics and builds knowledge graphs that support multi hop retrieval across long sequences.
 
 ### [Automatically Identifying Scene Boundaries](https://www.amazon.science/blog/automatically-identifying-scene-boundaries-in-movies-and-tv-shows) (ShotCoL, Amazon, 2021)  
-Introduces Shot Contrastive Learning (ShotCoL), a self supervised approach that learns shot representations by pulling together neighbouring shots and pushing apart random ones.  
-ShotCoL achieves state of the art accuracy on the MovieNet dataset while using only about 25 percent of the training labels and significantly fewer model parameters.
+Introduces Shot Contrastive Learning (ShotCoL), a self supervised approach that learns shot representations by pulling together neighbouring shots and pushing apart random ones. ShotCoL achieves state of the art accuracy on the MovieNet dataset while using only about 25 percent of the training labels and significantly fewer model parameters.
 
 ![ShotCoL overview](https://assets.amazon.science/dims4/default/310fcbe/2147483647/strip/true/crop/1921x1081+0+0/resize/1200x675!/format/webp/quality/90/?url=http%3A%2F%2Famazon-topics-brightspot.s3.amazonaws.com%2Fscience%2F9a%2F25%2Faceb07704f37bc0ee6ba2cc7d5c7%2Famazonscience-queryshotdiagram-marvelousmrsmaisel-jul22-v2.jpg)
 
@@ -238,9 +234,7 @@ It has been successfully evaluated on popular TV sitcoms such as Seinfeld, Frasi
 Identifying the active speaker in a scene is vital for accurate subtitling, dialogue analysis, and synchronisation of audio visual content.
 
 ### [GestSync](https://www.robots.ox.ac.uk/~vgg/research/gestsync/)  
-GestSync determines whether a person’s gestures are correlated with their speech, enabling speaker detection without visible faces.  
-Compared with lip sync approaches, gesture based synchronisation is more challenging because the relationship between voice and body movement is looser.  
-The dual encoder model can be trained using self supervised learning and supports applications in audio visual synchronisation and crowd scene speaker identification.  
+GestSync determines whether a person’s gestures are correlated with their speech, enabling speaker detection without visible faces. Compared with lip sync approaches, gesture based synchronisation is more challenging because the relationship between voice and body movement is looser. The dual encoder model can be trained using self supervised learning and supports applications in audio visual synchronisation and crowd scene speaker identification.  
 [Demo on HuggingFace](https://huggingface.co/spaces/sindhuhegde/gestsync)
 
 ---
