@@ -356,4 +356,57 @@ Features include:
 ---
 
 ## 4. Interaction & Generative
+
+Interfaces and tools that enable direct interaction with audiovisual collections or generate new outputs from them.
+
+---
+
+## Interfaces {#interfaces}
+
+### [WISE 2](https://gitlab.com/vgg/wise/wise/-/tree/wise2) (2025)  
+> *“WISE is a search engine for images, videos, and audio powered by multimodal AI, allowing you to quickly and easily search through large collections of audiovisual media.  
+> You can search using natural language, an uploaded image/audio file, or a combination of these modalities.  
+> Use WISE locally on your own collections of images/videos.”*  
+
+Open source ✔️ • [GitLab repository](https://gitlab.com/vgg/wise/wise/-/tree/wise2) (licence details in repo).  
+Supports **natural-language**, **image**, and **audio** queries for flexible retrieval.
+
+![WISE 2 natural language search](https://gitlab.com/vgg/wise/wise/-/raw/wise2/docs/assets/natural_language_search.png)
+
+[⬆️ Back to top](#4-interaction--generative)
+
+---
+
+## Visualisation {#visualisation}
+Visual analytics and generative display methods for enriched exploration of multimedia collections.
+
+[⬆️ Back to top](#4-interaction--generative)
+
+---
 ## 5. Standards
+
+Benchmarks and evaluation frameworks that assess the capabilities of video-centric large language models.
+
+### [TempCompass: Do Video LLMs Really Understand Videos?](https://llyx97.github.io/tempcompass/) (2024)  
+> *“Existing benchmarks fail to provide comprehensive feedback on the temporal perception ability of Video LLMs.  
+> Most cannot distinguish between different temporal aspects (e.g., speed, direction) and are limited in task diversity, hindering understanding of how temporal reasoning varies across tasks.”*  
+
+TempCompass tests **temporal reasoning** in Video LLMs, highlighting gaps in how models perceive speed, direction, and other time-based features.  
+Integrated into [VLMEvalKit](https://github.com/open-compass/VLMEvalKit), an open-source toolkit for one-command evaluation of large vision–language models.  
+
+![TempCompass overview](https://llyx97.github.io/tempcompass/LLaVA_files/overview.png)
+
+[⬆️ Back to top](#5-standards)
+
+---
+
+# 6. Research Groups and Projects
+Key research centres and collaborative initiatives exploring multimodal AI, video understanding, and creative technologies.
+
+- [Oxford Visual Geometry Group (VGG)](https://www.robots.ox.ac.uk/~vgg/) – Pioneers in computer vision, multimodal retrieval, and open-source tool development.  
+- [Centre for Creative Arts and Technologies (C-CATS)](https://c-cats.ac/) – Focuses on creative AI applications and interdisciplinary art–tech projects.  
+- [Data Competence Centre HERMES – 2nd Data Challenge](https://hermes-hub.de/forschen/datachallenges/challenges/challenge-2025.html) – 2025 competition to develop an **advanced discovery system enabling multimodal search** across 40 hours of .mp4 video (20 h from the German Archives and 20 h from the Netherlands Institute for Sound and Vision). Results expected Dec 2025.
+
+[⬆️ Back to top](#6-research-groups-and-projects)
+
+---
