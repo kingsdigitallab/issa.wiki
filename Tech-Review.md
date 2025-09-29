@@ -230,6 +230,43 @@ From low-level shot detection to high-level cinematic analysis and cross-modal r
 -----
 
 ## 2. Exploration
+
+This section surveys language-model approaches and exploratory tools for working with complex audiovisual or collection data.
+
+---
+
+## Language Models {#language-models}
+*Specify input and output modalities (e.g., image, video, sound, text) and model size where known.*
+
+### [Towards Fine-Grained Video Question Answering](https://arxiv.org/pdf/2503.06820) (25Q1)  
+> *“Integrated architecture for video understanding and fine-grained video question answering.”*  
+Focuses on **video → text QA**, combining temporal reasoning with detailed spatial analysis.  
+Model size not yet specified (research prototype).  
+Open source planned (check arXiv updates).  
+
+![Towards Fine-Grained VQA](https://moonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com/arxiv/towards-fine-grained-video-question-answering-0.png)
+
+[⬆️ Back to top](#2-exploration)
+
+---
+
+## Exploratory Interfaces {#exploratory-interfaces}
+
+### [Collection Space Navigator (CSN)](https://collection-space-navigator.github.io/) (2023)  
+> *“The Collection Space Navigator is an explorative visualization tool for researching collections and their multidimensional representations.  
+> Designed to better understand multidimensional data, its methods, and semantic qualities through spatial navigation and filtering.  
+> CSN can be used with any image collection and customised for specific research needs.”*  
+
+Interactive **image-collection explorer** supporting filtering, dimensionality reduction, and spatial navigation.  
+Open source ✔️ • [GitHub repository](https://github.com/Collection-Space-Navigator/CSN) (MIT Licence).  
+Try the [Jupyter Notebook](https://github.com/Collection-Space-Navigator/CSN/blob/main/CSN_notebook.ipynb) or [Google Colab demo](https://github.com/Collection-Space-Navigator/CSN/blob/main/CSN_colab.ipynb).
+
+![Collection Space Navigator](https://collection-space-navigator.github.io/static/images/figure1_.png)
+
+[⬆️ Back to top](#2-exploration)
+
+---
+
 ## 3. Retrieval
 ## 4. Interaction & Generative
 ## 5. Standards
