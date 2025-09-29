@@ -261,12 +261,99 @@ Interactive **image-collection explorer** supporting filtering, dimensionality r
 Open source ✔️ • [GitHub repository](https://github.com/Collection-Space-Navigator/CSN) (MIT Licence).  
 Try the [Jupyter Notebook](https://github.com/Collection-Space-Navigator/CSN/blob/main/CSN_notebook.ipynb) or [Google Colab demo](https://github.com/Collection-Space-Navigator/CSN/blob/main/CSN_colab.ipynb).
 
-![Collection Space Navigator](https://collection-space-navigator.github.io/static/images/figure1_.png)
-
 [⬆️ Back to top](#2-exploration)
 
 ---
 
 ## 3. Retrieval
+
+This section surveys semantic search tools and retrieval-augmented generation (RAG) workflows for video collections.
+
+---
+
+## Semantic Search {#semantic-search}
+Approaches that enable search across rich audiovisual data using semantic similarity rather than only keywords.
+
+[⬆️ Back to top](#3-retrieval)
+
+---
+
+## RAGs and Integrated Systems for Video Collections {#rags}
+Methods that combine retrieval with generation to support complex video understanding.
+
+### [How We Built Multimodal RAG for Audio and Video](https://www.ragie.ai/blog/how-we-built-multimodal-rag-for-audio-and-video) (July 2025, Ragie.ai)  
+Overview of a **video RAG workflow** integrating audio, video, and text for context-aware retrieval and response generation.  
+Closed source ❌ (commercial platform).
+
+![Multimodal RAG workflow](https://cdn.prod.website-files.com/668ae09defb59cd58ae9a488/6877eeccfabb5396edc82a35_av-main.png)
+
+---
+
+### [Towards an Improved Video RAG Workflow with Orchestration Support in a Visual Data Management System](https://dl.acm.org/doi/10.1145/3735654.3735945) (June 2025, Intel & IIT Hyderabad)  
+> *“Proposes a video RAG workflow that utilises the Visual Data Management System (VDMS) with Kubernetes orchestration to speed video context generation and response time without loss of accuracy.”*  
+
+Defines two retrieval modes:  
+* **CRAG** – exhaustive pre-processing converts video clips into long-text documents stored in a vector database.  
+* **iRAG** – incremental alternative running lighter AI models for faster context generation; escalates to CRAG only when needed.  
+Open source planned (check ACM link for updates).
+
+[⬆️ Back to top](#3-retrieval)
+
+---
+
+### [Reuters Imagen](https://imagen.io/)  
+Cloud-based media asset management platform used by archives such as the **Yorkshire Film Archive**.  
+Closed source ❌ • commercial SaaS.  
+Key features include scalable storage, AI-driven search, and rights-management tools.
+
+[⬆️ Back to top](#3-retrieval)
+
+---
+
+### [VideoRAG](https://github.com/HKUDS/VideoRAG) (Feb 2025, HKU & Baidu)  
+> *“Dual-channel architecture combining graph-driven textual knowledge grounding with hierarchical multimodal context encoding to preserve spatiotemporal patterns. Enables unbounded-length video understanding through dynamically constructed knowledge graphs while optimising retrieval efficiency.”*  
+Open source ✔️ • Apache-2.0.
+
+![VideoRAG architecture](https://video-rag.github.io/static/images/highlight_video/hl1.png)
+
+[⬆️ Back to top](#3-retrieval)
+
+---
+
+### [Video-RAG: Visually-aligned Retrieval-Augmented Long Video Comprehension](https://video-rag.github.io/) (Dec 2024, Xiamen & Rochester Universities)  
+> *“Training-free, cost-effective pipeline that extracts visually-aligned auxiliary texts (audio, OCR, object detection) and feeds them into a large vision–language model alongside video frames and queries. Offers low-compute single-turn retrieval and consistent performance gains on long-video benchmarks.”*  
+Open source ✔️ • MIT.
+
+[⬆️ Back to top](#3-retrieval)
+
+---
+
+### Proof-of-Concept: Moving Image Archive (Stormid)  
+Experimental pipeline for archive footage:  
+* Scene detection and chapterisation  
+* Subtitle-based summaries and titles  
+* Frame-content descriptions using OpenAI Vision to compensate for silent footage  
+* Word-cloud themes and interactive timelines linking people, places, or brands to specific clips.  
+Prototype only – no public code release.
+
+[⬆️ Back to top](#3-retrieval)
+
+---
+
+### [Neuravid](https://www.neuravid.io/)  
+Closed source ❌ • commercial platform for **chat-to-video** interaction and semantic retrieval.  
+Features include:  
+* Conversational search (returns timestamps and action summaries)  
+* Automatic transcription and format-specific summaries  
+* Speaker detection and multilingual support (40+ languages)  
+* Semantic segmentation by chapters and highlight detection  
+* Automatic clip generation from long videos.
+
+![Neuravid interface](https://www.neuravid.io/_next/image?url=%2Ffeature-screenshot.png&w=1920&q=75)
+
+[⬆️ Back to top](#3-retrieval)
+
+---
+
 ## 4. Interaction & Generative
 ## 5. Standards
