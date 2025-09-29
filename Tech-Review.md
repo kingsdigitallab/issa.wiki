@@ -60,40 +60,39 @@ Agents". Real-time transcription and translation.
 
 -----
 
-# 1. Enrichment / ETL  
-This page surveys recent research and open-source tools that support video enrichment, segmentation, and multimodal understanding.  
-> ⚡ **Note:** Text in block-quotes comes from tool/method documentation or research papers.  
-> 💡 **Our commentary** appears in normal paragraphs.
+# 1. Enrichment / ETL
+This page surveys recent research and open-source tools supporting video enrichment, segmentation, and multimodal understanding.  
+> ⚡ **Quoted text** is taken from papers, repos, or tool documentation.  
+> 💡 **Plain text** is our neutral commentary.
 
 ---
 
 ## Shot Segmentation / Shot Boundary Detection (SBD) {#shot-segmentation}
-Shot segmentation—also called shot boundary detection (SBD)—divides a video into its constituent camera shots (cuts, dissolves, fades).  
+Shot segmentation—also called shot boundary detection—divides a video into its constituent camera shots (cuts, dissolves, fades).  
 Accurate SBD underpins downstream tasks such as scene detection, video summarisation, and automated editing.
 
-- [Camera Shot Boundary Detection – task overview](https://paperswithcode.com/task/camera-shot-boundary-detection)  
-- [Performance leaderboard](https://paperswithcode.com/sota/camera-shot-boundary-detection-on-clipshots)
+- [Task overview](https://paperswithcode.com/task/camera-shot-boundary-detection) • [Performance leaderboard](https://paperswithcode.com/sota/camera-shot-boundary-detection-on-clipshots)
 
 ### [AutoShot](https://github.com/wentaozhu/AutoShot) (2023)  
-> *“Designed for robust detection of cuts, dissolves, and fades across diverse datasets.”*  
-Open source ✔️ • MIT Licence
+> *“Robust detection of cuts, dissolves, and fades across diverse datasets.”*  
+Open source ✔️ • MIT
 
 ### [MSU Shot Boundary Detection Benchmark](https://videoprocessing.ai/benchmarks/shot-boundary-detection.html) (2020–2021)  
-Benchmark site (open data set, various licences).
+Comprehensive benchmark for comparing SBD algorithms on standardised test material.
 
 ### [TransNetV2](https://github.com/soCzech/TransNetV2) (2020)  
-> *“Lightweight deep network offering fast and accurate SBD suitable for real time or large-scale pipelines.”*  
+> *“Lightweight deep network offering fast and accurate SBD suitable for real-time or large-scale pipelines.”*  
 Open source ✔️ • Apache-2.0
 
 ### [Comparison of SBD Methods](https://github.com/albanie/shot-detection-benchmarks?tab=readme-ov-file) (2016)  
 Includes  
-[PySceneDetect](https://github.com/Breakthrough/PySceneDetect) (2014–2024, open source ✔️ • BSD-3)  
-[ffprobe/ffmpeg](https://ffmpeg.org/) (LGPL/GPL)  
+[PySceneDetect](https://github.com/Breakthrough/PySceneDetect) (2014–2024, BSD-3),  
+[ffprobe/ffmpeg](https://ffmpeg.org/) (LGPL/GPL), and  
 [ShotDetect](https://github.com/johmathe/Shotdetect) (2012–2023, GPL-3).  
 
 ![PySceneDetect Logo](https://raw.githubusercontent.com/Breakthrough/PySceneDetect/main/website/pages/img/pyscenedetect_logo_small.png)
 
-[⬆️ Back to top](#1-enrichmentetl)
+[⬆️ Back to top](#1-enrichment--etl)
 
 ---
 
@@ -101,16 +100,16 @@ Includes
 Scene segmentation groups consecutive shots into semantically coherent scenes, enabling narrative-level understanding.
 
 ### [SceneRAG](https://arxiv.org/abs/2506.07600) (2025)  
-> *“Retrieval-augmented generation framework that segments videos into narrative-consistent scenes using LLMs.”*  
+> *“Unified framework that leverages large language models to segment videos into narrative-consistent scenes by processing ASR transcripts alongside temporal metadata. Initial boundaries are refined through lightweight heuristics and iterative correction. For each scene, the framework fuses visual and textual information to build a knowledge graph for multi-hop retrieval.”*  
 Open source planned (check repo).
 
 ### [ShotCoL](https://www.amazon.science/blog/automatically-identifying-scene-boundaries-in-movies-and-tv-shows) (Amazon, 2021)  
-Closed source ❌ • Proprietary research  
-> *“Self-supervised approach that learns shot representations by pulling together neighbouring shots and pushing apart random ones.”*
+> *“Self-supervised shot contrastive learning approach (ShotCoL) maximises similarity between neighbouring shots and separates random shots, achieving state-of-the-art accuracy on the MovieNet dataset while using only ~25 % of labels and fewer model parameters.”*  
+Closed source ❌
 
 ![ShotCoL overview](https://assets.amazon.science/dims4/default/310fcbe/2147483647/strip/true/crop/1921x1081+0+0/resize/1200x675!/format/webp/quality/90/?url=http%3A%2F%2Famazon-topics-brightspot.s3.amazonaws.com%2Fscience%2F9a%2F25%2Faceb07704f37bc0ee6ba2cc7d5c7%2Famazonscience-queryshotdiagram-marvelousmrsmaisel-jul22-v2.jpg)
 
-[⬆️ Back to top](#1-enrichmentetl)
+[⬆️ Back to top](#1-enrichment--etl)
 
 ---
 
@@ -118,33 +117,33 @@ Closed source ❌ • Proprietary research
 Multimodal embedding models map images, video frames, and text into a shared representation space for cross-modal search and retrieval.
 
 ### [VLM2Vec-V2](https://tiger-ai-lab.github.io/VLM2Vec/) (2025)  
-> *“Encodes images of any resolution and text of any length, supporting instruction-guided retrieval.”*  
-Open source ✔️ • MIT Licence  
+> *“Single multimodal embedding model that can encode images of any resolution and text of any length. Supports instruction-guided representations for task-specific retrieval, outperforming traditional CLIP/BLIP embeddings.”*  
+Open source ✔️ • MIT
 
 ![VLM2Vec teaser](https://tiger-ai-lab.github.io/VLM2Vec/static/images/teaser.png)
 
-[⬆️ Back to top](#1-enrichmentetl)
+[⬆️ Back to top](#1-enrichment--etl)
 
 ---
 
 ## Visual Question Answering (VQA) {#vqa}
-Visual Question Answering combines image/video understanding with natural-language reasoning to answer free-form questions.  
-- [Latest VQA papers and code](https://paperswithcode.com/task/visual-question-answering/latest)
+Visual Question Answering combines image or video understanding with natural-language reasoning to answer free-form questions.  
+- [Latest papers and code](https://paperswithcode.com/task/visual-question-answering/latest)
 
-[⬆️ Back to top](#1-enrichmentetl)
+[⬆️ Back to top](#1-enrichment--etl)
 
 ---
 
 ## Cinematic Feature Classification {#cinematic}
-Beyond detecting shots and scenes, researchers are training models to recognise cinematographic properties such as camera angle, framing, lighting, and lens choice.
+Researchers are training models to recognise cinematographic properties such as camera angle, framing, lighting, and lens type.
 
 ### [ShotBench / ShotVL](https://vchitect.github.io/ShotBench-project/) (2025)  
-> *“Benchmark and specialist model for expert-level cinematic understanding covering shot size, framing, camera angle, lens type, lighting condition, composition, and camera movement.”*  
+> *“Benchmark (ShotBench) and specialist model (ShotVL) covering shot size, framing, camera angle, lens type, lighting condition, composition, and camera movement. Highlights understanding gaps in general-purpose VLMs; the 3 B parameter ShotVL matches or exceeds much larger models on several tasks.”*  
 Open source ✔️ • Apache-2.0  
 
 ![ShotBench cinematic features](https://vchitect.github.io/ShotBench-project/assets/images/overview/figure1.jpg)
 
-[⬆️ Back to top](#1-enrichmentetl)
+[⬆️ Back to top](#1-enrichment--etl)
 
 ---
 
@@ -153,15 +152,34 @@ Video understanding models integrate temporal, visual, and sometimes audio/text 
 
 - [Latest papers and code](https://paperswithcode.com/task/video-understanding/latest)
 
-Examples (licence status varies—check individual repos):  
-* [Flash-VStream](https://zhang9302002.github.io/vstream-iccv-page/) (2025) – open source ✔️  
-* [Video-STaR](https://github.com/orrzohar/Video-STaR) (2024) – open source ✔️  
-* [VideoAgent](https://wxh1996.github.io/VideoAgent-Website/) (2024) – open source ✔️  
-* [Shot2Story](https://github.com/bytedance/Shot2Story/tree/master/code) (2023– ) – open source ✔️  
-* [Eagle 2.5](https://github.com/NVlabs/EAGLE) (2025) – open source ✔️  
-* [Twelve Labs](https://www.twelvelabs.io/) – commercial platform ❌ (closed).
+### [Flash-VStream](https://zhang9302002.github.io/vstream-iccv-page/) (2025)  
+> *“Efficient video language model capable of processing extremely long videos in real time. Introduces a Flash Memory module combining a low-capacity context memory for long-range temporal information with a high-capacity augmentation memory for detailed spatial features.”*  
+Open source ✔️ (7 B model available on HuggingFace)  
 
-[⬆️ Back to top](#1-enrichmentetl)
+### [Video-STaR](https://github.com/orrzohar/Video-STaR) (2024)  
+> *“Self-training framework for video language models that cycles between generating and filtering answers, leveraging existing labelled datasets as weak supervision to improve general video understanding and adaptability to new tasks.”*  
+Open source ✔️
+
+### [VideoAgent](https://wxh1996.github.io/VideoAgent-Website/) (2024)  
+> *“Agent-based system where a large language model acts as a planner, iteratively identifying key frames and compiling evidence to answer complex questions while processing only a small subset of frames.”*  
+Open source ✔️
+
+### [Shot2Story](https://mingfei.info/shot2story/) (2023– )  
+> *“Multi-shot video understanding benchmark containing shot-level captions, video summaries, and question–answer pairs supporting single-shot captioning, multi-shot summarisation, and multi-shot QA.”*  
+Open source ✔️
+
+### [Eagle 2.5](https://github.com/NVlabs/EAGLE) (2025)  
+> *“Next-generation long-context vision-language model tackling reasoning over extended video sequences and high-resolution imagery while addressing training and computational challenges.”*  
+Open source ✔️
+
+### [Twelve Labs](https://www.twelvelabs.io/) (2025)  
+Commercial platform ❌  
+> *“Proprietary models Pegasus and Marengo enable cross-modal retrieval across text, audio, image, and video.”*  
+[Playground](https://playground.twelvelabs.io/) • [Models overview](https://www.twelvelabs.io/product/models-overview)
+
+![Marengo embeddings](https://framerusercontent.com/images/l2R9Pj2qWhAP2fSZAGyx0NSDQ.png?width=4799&height=1741)
+
+[⬆️ Back to top](#1-enrichment--etl)
 
 ---
 
@@ -169,14 +187,14 @@ Examples (licence status varies—check individual repos):
 Audio Description (AD) provides narrated commentary to make visual content accessible.
 
 ### [DANTE-AD](https://andrewjohngilbert.github.io/DANTE-AD/) (2025)  
-> *“Dual-vision Transformer fusing frame and scene embeddings for context-aware AD over long sequences.”*  
-Open source ✔️ • MIT Licence
+> *“Dual-vision Transformer fusing frame-level and scene-level embeddings with sequential cross-attention to enable context-aware AD over long sequences. Achieves state-of-the-art performance on multiple NLP and LLM metrics.”*  
+Open source ✔️ • MIT
 
 ### [AutoAD III](https://www.robots.ox.ac.uk/~vgg/research/autoad/) (2024)  
-> *“Constructs aligned video/AD datasets and introduces new evaluation metrics.”*  
+> *“Constructs new aligned video/AD datasets and introduces Q-former architecture and domain-specific evaluation metrics for automatic AD generation.”*  
 Open source ✔️ • GPL-3
 
-[⬆️ Back to top](#1-enrichmentetl)
+[⬆️ Back to top](#1-enrichment--etl)
 
 ---
 
@@ -184,10 +202,10 @@ Open source ✔️ • GPL-3
 Automatic subtitling generates speaker-aware transcripts of dialogue with precise timing and character identification.
 
 ### [Look, Listen and Recognise](https://www.robots.ox.ac.uk/~vgg/research/look-listen-recognise/) (2023)  
-Open source ✔️ • GPL-3  
-> *“Character-aware audio-visual method creating full transcripts with time-aligned speech segments and speaker labels.”*
+> *“Audio-visual method that creates full transcripts with time-aligned speech segments and speaker labels without requiring face detection or tracking. Evaluated on sitcoms such as Seinfeld, Frasier, and Scrubs.”*  
+Open source ✔️ • GPL-3
 
-[⬆️ Back to top](#1-enrichmentetl)
+[⬆️ Back to top](#1-enrichment--etl)
 
 ---
 
@@ -195,19 +213,19 @@ Open source ✔️ • GPL-3
 Identifying the active speaker is vital for accurate subtitling and dialogue analysis.
 
 ### [GestSync](https://www.robots.ox.ac.uk/~vgg/research/gestsync/)  
+> *“Determines whether a person’s gestures are correlated with their speech, enabling speaker detection without visible faces. Gesture-based synchronisation is more challenging than lip-sync due to looser correlations.”*  
 Open source ✔️ • GPL-3  
-> *“Determines whether a person’s gestures are correlated with their speech, enabling speaker detection without visible faces.”*  
 [Demo on HuggingFace](https://huggingface.co/spaces/sindhuhegde/gestsync)
 
-[⬆️ Back to top](#1-enrichmentetl)
+[⬆️ Back to top](#1-enrichment--etl)
 
 ---
 
 ## Summary
 These tools illustrate rapid advances in video segmentation, multimodal embedding, and content understanding.  
-From low-level shot detection to high-level cinematic analysis and cross-modal retrieval, they form a rich ecosystem to support archival enrichment, intelligent search, and innovative user experiences in moving-image collections.
+From low-level shot detection to high-level cinematic analysis and cross-modal retrieval, they form a rich ecosystem for archival enrichment, intelligent search, and innovative user experiences in moving-image collections.
 
-[⬆️ Back to top](#1-enrichmentetl)
+[⬆️ Back to top](#1-enrichment--etl)
 
 -----
 
