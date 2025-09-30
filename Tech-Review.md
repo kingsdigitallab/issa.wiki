@@ -63,7 +63,7 @@ Agents". Real-time transcription and translation.
 # 1. Enrichment / ETL
 This page surveys recent research and open-source tools supporting video enrichment, segmentation, and multimodal understanding.  
 > ⚡ **Quoted text** is taken from papers, repos, or tool documentation.  
-> 💡 **Plain text** is our neutral commentary.
+> 💡 **Plain text** is our own (ISSA) commentary.
 
 ---
 
