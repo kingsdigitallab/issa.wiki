@@ -7,16 +7,23 @@ In line with this objective, we drafted this tech review, which is a dedicated s
 - Potential standards, schemas, taxonomies, tools or methods that could be built on top of the DEERIN prototype  (rather than reproducing)
 - Spotting trends about what the AI landscape is likely to offer in the medium and long term for screen archives
 
+-----
+
 ## Contributing
-This review was conducted by [Geoffroy Noël](https://kdl.kcl.ac.uk/about/people/geoffroy-noel/) (Senior Research Software Engineer), and [Daniel Chávez Heras](https://www.kcl.ac.uk/people/daniel-chavez-heras) (Principal Investigator, ISSA), from March to September 2025 as part of the first phase of ISSA. Although the project timeline requires a cut-off point, the entries can be updated or added as needed by project partners, collaborators, sector providers and organisations. To add something to this list, please create a pull request making sure you inlcude the following:
+This review was conducted by [Geoffroy Noël](https://kdl.kcl.ac.uk/about/people/geoffroy-noel/) (Senior Research Software Engineer), and [Daniel Chávez Heras](https://www.kcl.ac.uk/people/daniel-chavez-heras) (Principal Investigator, ISSA), from March to September 2025 as part of the first phase of ISSA. Although the project timeline requires a cut-off point, the entries can be updated or added as needed by project partners, collaborators, sector providers and organisations. To add something to this list, please create a pull request making sure you include the following:
 
 - Title
-- Link to their online home (e.g. github or arxiv), a publication (or last update) 
+- Link to their online home (e.g. GitHub or arXiv), a publication (or last update) 
 - Date
 - Entry category (e.g. benchmark, algorithm, model, ...)
 - Open/closed source
 
-Optionally, for tools, you can list key/distinctive features; and for articles, one sentence highlighting the relevance to ISSA. Indicate if tool is not fully open source.
+Optionally, for tools, you can list key/distinctive features; and for articles, one sentence highlighting the relevance to ISSA. Indicate if the tool is not fully open source.
+
+⚡ Quoted text is taken from papers, repositories, or tool documentation.  
+💡 Plain text is our own (ISSA) commentary.
+
+-----
 
 ## Index
 0. [Existing systems and technologies used by screen archives](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#0-existing-systems-and-technologies-used-by-screen-archives)
@@ -25,6 +32,8 @@ Optionally, for tools, you can list key/distinctive features; and for articles, 
 3. [Retrieval](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#3-retrieval)
 4. [Interaction & Generative](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#4-interaction--generative)
 5. [Standards](https://github.com/kingsdigitallab/issa/wiki/Tech-Review#5-standards)
+
+-----
 
 ## 0. Existing systems and technologies used by screen archives
 
@@ -60,10 +69,11 @@ Agents". Real-time transcription and translation.
 
 -----
 
-# 1. Enrichment / ETL
-This page surveys recent research and open-source tools supporting video enrichment, segmentation, and multimodal understanding.  
-> ⚡ **Quoted text** is taken from papers, repos, or tool documentation.  
-> 💡 **Plain text** is our own (ISSA) commentary.
+## 1. Enrichment / ETL
+
+This page surveys recent research and open-source tools supporting video enrichment, segmentation, and multimodal understanding.
+
+- [Trending research on Hugging Face](https://huggingface.co/papers/trending?q=ETL)  
 
 ---
 
@@ -71,7 +81,7 @@ This page surveys recent research and open-source tools supporting video enrichm
 Shot segmentation—also called shot boundary detection—divides a video into its constituent camera shots (cuts, dissolves, fades).  
 Accurate SBD underpins downstream tasks such as scene detection, video summarisation, and automated editing.
 
-- [Task overview](https://paperswithcode.com/task/camera-shot-boundary-detection) • [Performance leaderboard](https://paperswithcode.com/sota/camera-shot-boundary-detection-on-clipshots)
+- [Related papers (Hugging Face)](https://huggingface.co/papers/trending?q=shot%20boundary%20detection) • [Model search](https://huggingface.co/models?search=shot%20boundary%20detection)
 
 ### [AutoShot](https://github.com/wentaozhu/AutoShot) (2023)  
 > *“Robust detection of cuts, dissolves, and fades across diverse datasets.”*  
@@ -128,7 +138,7 @@ Open source ✔️ • MIT
 
 ## Visual Question Answering (VQA) {#vqa}
 Visual Question Answering combines image or video understanding with natural-language reasoning to answer free-form questions.  
-- [Latest papers and code](https://paperswithcode.com/task/visual-question-answering/latest)
+- [Trending research on Hugging Face](https://huggingface.co/papers/trending?q=VQA)
 
 [⬆️ Back to top](#1-enrichment--etl)
 
@@ -148,9 +158,12 @@ Open source ✔️ • Apache-2.0
 ---
 
 ## Video Understanding {#video-understanding}
-Video understanding models integrate temporal, visual, and sometimes audio/text information to analyse long, complex streams.
 
-- [Latest papers and code](https://paperswithcode.com/task/video-understanding/latest)
+Understanding moving images at scale involves automatically detecting, describing, and retrieving scenes using multimodal AI models that connect vision, language, and sound.
+
+![Video Understanding Illustration](https://path/to/their/image.jpg)
+
+- [Trending research on Hugging Face](https://huggingface.co/papers/trending?q=video%20understanding)
 
 ### [Flash-VStream](https://zhang9302002.github.io/vstream-iccv-page/) (2025)  
 > *“Efficient video language model capable of processing extremely long videos in real time. Introduces a Flash Memory module combining a low-capacity context memory for long-range temporal information with a high-capacity augmentation memory for detailed spatial features.”*  
@@ -244,7 +257,8 @@ Focuses on **video → text QA**, combining temporal reasoning with detailed spa
 Model size not yet specified (research prototype).  
 Open source planned (check arXiv updates).  
 
-![Towards Fine-Grained VQA](https://moonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com/arxiv/towards-fine-grained-video-question-answering-0.png)
+![Model architecture for Fine-Grained VQA](https://arxiv.org/html/2502.20964v2/x1.png)
+*Figure: Architecture from "Towards Fine-Grained Visual Question Answering" (arXiv, 2025).*
 
 [⬆️ Back to top](#2-exploration)
 
@@ -328,7 +342,7 @@ Open source ✔️ • MIT.
 
 ---
 
-### Proof-of-Concept: Moving Image Archive (Stormid)  
+### Proof-of-Concept: Moving Image Archive ([Stormid](https://stormid.com)) 
 Experimental pipeline for archive footage:  
 * Scene detection and chapterisation  
 * Subtitle-based summaries and titles  
@@ -400,7 +414,7 @@ Integrated into [VLMEvalKit](https://github.com/open-compass/VLMEvalKit), an ope
 
 ---
 
-# 6. Research Groups and Projects
+## 6. Research Groups and Projects
 Key research centres and collaborative initiatives exploring multimodal AI, video understanding, and creative technologies.
 
 - [Oxford Visual Geometry Group (VGG)](https://www.robots.ox.ac.uk/~vgg/) – Pioneers in computer vision, multimodal retrieval, and open-source tool development.  
@@ -408,5 +422,17 @@ Key research centres and collaborative initiatives exploring multimodal AI, vide
 - [Data Competence Centre HERMES – 2nd Data Challenge](https://hermes-hub.de/forschen/datachallenges/challenges/challenge-2025.html) – 2025 competition to develop an **advanced discovery system enabling multimodal search** across 40 hours of .mp4 video (20 h from the German Archives and 20 h from the Netherlands Institute for Sound and Vision). Results expected Dec 2025.
 
 [⬆️ Back to top](#6-research-groups-and-projects)
+
+---
+
+## 7. Related Projects
+
+- [European Film Gateway](https://www.europeanfilmgateway.eu/) – A portal providing access to digitised film heritage from archives across Europe.  
+- [Video Browser Showdown](https://videobrowsershowdown.org/) – Annual competition for interactive video retrieval systems.  
+- [EUscreen](https://euscreen.eu/) – Platform offering open access to audiovisual heritage from European broadcasters and archives.  
+- [Learning on Screen](https://learningonscreen.ac.uk/) – UK educational charity providing access to film and television for teaching and research.  
+- [Archives for Education: Make Film History](https://www.archivesforeducation.com/makefilmhistory) – Collaborative project supporting creative reuse of archival footage in education.
+
+[⬆️ Back to top](#7-related-projects)
 
 ---
