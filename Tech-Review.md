@@ -10,7 +10,7 @@ In line with this objective, we drafted this tech review, which is a dedicated s
 -----
 
 ## Contributing
-This review was conducted by [Geoffroy Noël](https://kdl.kcl.ac.uk/about/people/geoffroy-noel/) (Senior Research Software Engineer), and [Daniel Chávez Heras](https://www.kcl.ac.uk/people/daniel-chavez-heras) (Principal Investigator, ISSA), from March to September 2025 as part of the first phase of ISSA. The presentation for the Wiki was assembled by Kirsty Warner. Although the project timeline requires a cut-off point, the entries can be updated or added as needed by project partners, collaborators, sector providers and organisations. To add something to this list, please create a pull request making sure you include the following:
+This review was conducted by [Geoffroy Noël](https://kdl.kcl.ac.uk/about/people/geoffroy-noel/) (Senior Research Software Engineer), and [Daniel Chávez Heras](https://www.kcl.ac.uk/people/daniel-chavez-heras) (Principal Investigator, ISSA), from March to September 2025 as part of the first phase of ISSA. The presentation for the Wiki was assembled by [Kirsty Warner](https://warwick.ac.uk/fac/soc/pais/people/warner/). Although the project timeline requires a cut-off point, the entries can be updated or added as needed by project partners, collaborators, sector providers and organisations. To add something to this list, please create a pull request making sure you include the following:
 
 - Title
 - Link to their online home (e.g. GitHub or arXiv), a publication (or last update) 
