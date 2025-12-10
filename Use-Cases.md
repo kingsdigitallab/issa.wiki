@@ -1,4 +1,4 @@
-# Use Cases
+# 🗂️ **Use Cases**
 
 Modern moving-image archives hold vast collections of digitised film, video, and broadcast materials. These collections are rich cultural assets, but many files are extremely long, minimally catalogued, and difficult for the public or researchers to discover and use.
 
@@ -9,30 +9,21 @@ Each use case reflects what partners told us in interviews, including direct quo
 The following example focuses on one of the most widespread challenges for archives today: **making long-form, minimally catalogued video files discoverable through automated or semi-automated segmentation.**
 
 ---
+---
 
-# Use Case 1  
-## Semantic Segmentation at Scale  
-**User Type:** Collections manager / archivist
+# 🟦 **USE CASE 1 — Semantic Segmentation at Scale**
+
+### **User Type:** Collections manager / archivist
 
 ---
 
-## Background & Context
-
-The purpose of this document is to support the design process within KDL SDLC via the definition of use cases or scenarios by user types or personas.
-
-Scenarios are drafted and discussed with the project team. Ideally, use cases should align with high-level requirements defined in the project Product Quote to drive data model definition and development.
-
-Use cases should ideally lead to identification of user testing units later in the evolutionary development cycle.
-
----
-
-## USER TYPE #1 (Collections manager / archivist)
+## 👤 USER TYPE #1 (Collections manager / archivist)
 
 As an archivist or technician working with long-form digitised content, one of the most pressing challenges is making compilation footage usable, searchable, and visible to the public. Heritage 2022 focused on the preservation of vulnerable collections.
 
 From the H2022 final report:
 
-> “Heritage 2022 was a preservation-led programme to safeguard high-risk, significant collections held by the BFI National Archive and the Regional and National Archives across the UK, which ran from 2017 to 2023. The core rationale for the Heritage 2022 programme is reflected in project documentation as follows: ‘Together, we are racing against time to save our stories before it is too late particularly for those held on […] videotape formats at risk of permanent loss.’  
+> “Heritage 2022 was a preservation-led programme to safeguard high-risk, significant collections held by the BFI National Archive and the Regional and National Archives across the UK, which ran from 2017 to 2023. The core rationale for the Heritage 2022 programme is reflected in project documentation as follows: ‘Together, we are racing against time to save our stories before it is too late particularly for those held on […] videotape formats at risk of permanent loss.’
 > The Videotape digitisation strand was the largest of the Heritage 2022 programme’s seven strands, with the ambitious goal of digitising and preserving 100,000 videotape titles into the BFI National Archives Digital Preservation Infrastructure (DPI).”
 
 However, many digitised files now sit inaccessibly on hard drives or LTO tapes. Without meaningful segmentation, these files remain difficult to surface, search, or reuse. As one archivist noted, **“anything that could speed up the cataloguing of this backlog would be helpful” (05.06.2025).**
@@ -45,20 +36,19 @@ Automated segmentation tools, particularly those using visual separator detectio
 
 ---
 
-## Title  
-**Semantic segmentation at scale**
+## 🏷️ **Semantic segmentation at scale**
 
-## Narrative  
+## 🎯 Narrative  
 As a collections manager at a film and television archive that participated in the Heritage 2022 project, I want to transform a large number of H2022 digitised videotapes into a useful collection for our users.
 
 ---
 
-# Acceptance Criteria & Scenarios
+# 📌 Acceptance Criteria & Scenarios
 
 ---
 
-## Scenario 1 — Traditional computer vision–based segmentation  
-**Automatically detect separators to define clip boundaries**
+## 🟩 Scenario 1 — Traditional computer vision–based segmentation  
+### **Automatically detect separators to define clip boundaries**
 
 **Given**  
 - an H2022 videotape (video file, ~45 minutes long) containing multiple clips (e.g., news rushes, stories, programmes),  
@@ -77,8 +67,8 @@ Consistency of separators in time and across archives is key to making this proc
 
 ---
 
-## Scenario 2 — Metadata-alignment-based segmentation  
-**Segment content without consistent visual separators**
+## 🟦 Scenario 2 — Metadata-alignment-based segmentation  
+### **Segment content without consistent visual separators**
 
 **Given**  
 - a long-form video where some metadata exists at the clip/story level but alignment and accuracy are unreliable,  
@@ -96,7 +86,7 @@ This frames the task as an alignment problem rather than a separator-detection p
 
 ---
 
-## Scenario 3 — LVM-based semi-automated segmentation
+## 🟨 Scenario 3 — LVM-based semi-automated segmentation
 
 **Given**  
 - inconsistent or inaccurate input files and metadata,  
@@ -110,16 +100,19 @@ This frames the task as an alignment problem rather than a separator-detection p
 
 This scenario shifts the focus from crafting a custom detector or aligning with existing metadata to a semi-automated system that relies on expert validation at the output stage.
 
-
-# Use Case 2  
-## Place-Based Search and Retrieval  
-**User Type:** Archivist, Curator, or Outreach Programmer
+---
 
 ---
 
-## USER TYPE #2 (Archivist, Curator, or Outreach Programmer)
+# 🟦 **USE CASE 2 — Place-Based Search and Retrieval**
 
-As an archivist, curator, or outreach programmer, the ability to retrieve and present archival material by place is central to public engagement, especially in community and regional contexts. Many archives hold footage that is not indexed by location, which creates major barriers for outreach. Being regional archives, their audiences have a deep sense of connection with their region, and strengthening community identity through screen culture is an explicit or implicit objective of their public programmes. A sense of place plays a very important role in this process. As one ISSA partner put it:  
+### **User Type:** Archivist, Curator, or Outreach Programmer
+
+---
+
+## 👤 USER TYPE #2 (Archivist, Curator, or Outreach Programmer)
+
+As an archivist, curator, or outreach programmer, the ability to retrieve and present archival material by place is central to public engagement, especially in community and regional contexts. Many archives hold footage that is not indexed by location, which creates major barriers for outreach. Being regional archives, their audiences have a deep sense of connection with their region, and strengthening community identity through screen culture is an explicit or implicit objective of their public programmes. A sense of place plays a very important role in this process. As one ISSA partner put it:
 
 > “the first thing people want to see is their hometown. Whether you're going to a care home, a historical society, or a rural community group, place is the entry point. But unless the archive is indexed by place, and many are not, finding relevant material is like searching blind” (01.05.2025).
 
@@ -131,19 +124,18 @@ By enabling place-based retrieval at scale, this approach would support screenin
 
 ---
 
-## Title  
-**Place-based search and retrieval**
+## 🏷️ **Place-based search and retrieval**
 
-## Narrative  
+## 🎯 Narrative  
 As a curator or programmer planning a screening or developing a themed season for a specific community, I want to search the archive so that I can quickly identify relevant material that might be related to a particular town or region, even when the archive items are not explicitly labeled or tagged with geographical information.
 
 ---
 
-# Acceptance Criteria & Scenarios
+# 📌 Acceptance Criteria & Scenarios
 
 ---
 
-## Scenario 1: Detecting landmarks in video using external reference data
+## 🟩 Scenario 1 — Detecting landmarks in video using external reference data
 
 **Given**  
 - a collection of digital videos with sparse place-based metadata,  
@@ -158,7 +150,7 @@ As a curator or programmer planning a screening or developing a themed season fo
 
 ---
 
-## Scenario 2: Feedback mechanism to enrich metadata
+## 🟦 Scenario 2 — Feedback mechanism to enrich metadata
 
 **Given**  
 - a video segment positively identified as containing a landmark (e.g. a town hall or statue verified by a curator),  
@@ -173,7 +165,7 @@ As a curator or programmer planning a screening or developing a themed season fo
 
 ---
 
-## Scenario 3: Geo-search interface
+## 🟨 Scenario 3 — Geo-search interface
 
 **Given**  
 - an outreach programmer preparing a screening or season (e.g. for a rural or remote audience),  
@@ -186,13 +178,17 @@ As a curator or programmer planning a screening or developing a themed season fo
 - the system searches relevant images, text, and sound that might be related to that place in the archive,  
 - and outputs a series of candidate shots for the curator to validate and select from.
 
-# Use Case 3  
-## Automated Audio Description of Historical Material  
-**User Type:** Outreach Programmer, Accessibility Lead, or Archivist
+---
 
 ---
 
-## USER TYPE #3 (Outreach Programmer, Accessibility Lead, or Archivist)
+# 🟦 **USE CASE 3 — Automated Audio Description of Historical Material**
+
+### **User Type:** Outreach Programmer, Accessibility Lead, or Archivist
+
+---
+
+## 👤 USER TYPE #3 (Outreach Programmer, Accessibility Lead, or Archivist)
 
 As an outreach programmer, accessibility lead, or archivist, providing inclusive access to screen heritage is increasingly important, especially for public-facing programming and community events. However, archives often lack the resources or capacity to offer consistent audio description across their collections. This use case proposes testing automated audio description tools, such as AutoAD, Look-Listen-Recognise, and the WISE framework developed by Giles et al., to generate first-pass descriptions that can be reviewed, refined, or rejected by human staff.
 
@@ -202,29 +198,24 @@ The feasibility of this use case is strengthened by existing experimentation wit
 
 One case that came up several times in conversation was the possibility of making material accessible to visually impaired audiences. The process for this is generally by contracting audio description services (AD). These are highly specialised and resource-intensive services that, for example, can be hired for accessible screenings. Audio description is a complex activity because it involves not only describing what is on screen but conveying to an audience the narrative and affective content of the material, honouring its tone and intention, while fitting these descriptions in the gaps between key dialogue, music or other sound elements.
 
-[quote from the transcript, NWFA]
-
 This kind of narrative/emotional description is appealing to researchers in the computer vision and video understanding community. There are prototypes for automated video description tools and systems with the potential of scaling access to audiovisual collections. One of their key difficulties is to obtain high-quality training data to fit their systems to historical material and to validate the outputs of their systems.
-
-[quote from Andrew G. from the meeting/workshop]
 
 This approach would also allow archives to evaluate how automated description compares with human-produced alternatives, explore audience preferences, and ensure any gaps or issues with machine-generated audio descriptions are identified promptly. Given the wider policy context around inclusive cultural provision, introducing AI-based workflows for accessibility would represent a meaningful step forward.
 
 ---
 
-## Title  
-**Automated audio description of historical material**
+## 🏷️ **Automated audio description of historical material**
 
-## Narrative  
+## 🎯 Narrative  
 As a programmer or public outreach lead, I want to make archive material accessible to visually impaired audiences, so that they can benefit too from the archive’s holdings and collections.
 
 ---
 
-# Acceptance Criteria & Scenarios
+# 📌 Acceptance Criteria & Scenarios
 
 ---
 
-## Scenario 1: Automated Audio Description
+## 🟩 Scenario 1: Automated Audio Description
 
 **Given**  
 - a digital video file as input,  
@@ -239,13 +230,17 @@ As a programmer or public outreach lead, I want to make archive material accessi
 - and choose whether to accept, edit, regenerate, or reject the generated output,  
 - and/or the programmer enables the evaluation of the generated output with a live audience, ideally with a control group.
 
-# Use Case 4  
-## Interfaces for Algorithmic Editing and Creative Re-use  
-**User Type:** Archivist / Collections Manager
+---
 
 ---
 
-## USER TYPE #4 (Archivist / Collections Manager)
+# 🟦 **USE CASE 4 — Interfaces for Algorithmic Editing and Creative Re-use**
+
+### **User Type:** Archivist / Collections Manager
+
+---
+
+## 👤 USER TYPE #4 (Archivist / Collections Manager)
 
 As an archivist, digital collections officer, or acquisitions lead, identifying and preserving born-digital video content from platforms like YouTube, TikTok, and livestreams is increasingly central to maintaining a representative record of cultural life. However, workflows for acquiring this material remain underdeveloped across the sector. This use case proposes a system for scanning online platforms using keyword, creator, and geographic filters, and automatically generating metadata and preservation-ready access copies for long-term storage.
 
@@ -255,29 +250,23 @@ Several institutions acknowledged that these gaps also extend to independent or 
 
 Introducing automated systems for capture, metadata generation, and rights tagging would help archives meet evolving expectations around relevance, diversity, and inclusivity. It would also align with long-term preservation goals by establishing clear provenance and access protocols for digital-native materials that are currently at risk of disappearing.
 
-https://github.com/antiboredom/videogrep  
-https://antiboredom.github.io/videogrep  
-https://www.kasparai.com/  
-
-Creative Reuse
-
 ---
 
-## Title  
+## 🏷️ Title  
 **Interfaces for algorithmic editing and creative re-use**
 
-## Narrative  
+## 🎯 Narrative  
 As an archivist responsible for collection development and digital preservation,  
 I want to identify, acquire, and catalogue born-digital video content (e.g. YouTube, TikTok, livestreams),  
 So that the archive can remain relevant, representative, and future-proofed for researchers and the public.
 
 ---
 
-# Acceptance Criteria & Scenarios
+# 📌 Acceptance Criteria & Scenarios
 
 ---
 
-## Scenario 1: Generate audio description using AI models
+## 🟩 Scenario 1: Generate audio description using AI models
 
 **Given**  
 - a set of keywords, creators, or geographic filters (e.g. location tags or hashtags),  
@@ -292,7 +281,7 @@ So that the archive can remain relevant, representative, and future-proofed for 
 
 ---
 
-## Scenario 2: Assign archival metadata and ensure sustainable access
+## 🟦 Scenario 2: Assign archival metadata and ensure sustainable access
 
 **Given**  
 - a collected born-digital video,  
@@ -304,3 +293,5 @@ So that the archive can remain relevant, representative, and future-proofed for 
 **Then**  
 - the system applies a metadata framework suitable for non-broadcast material,  
 - and stores preservation and access copies with clear provenance and licensing metadata.
+
+---
