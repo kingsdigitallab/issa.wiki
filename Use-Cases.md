@@ -55,11 +55,9 @@ Use generalist models to generate segments with archivist validation.
 
 ---
 
----
-
 # 🟦 **USE CASE 2 — Place-Based Search and Retrieval**
 
-### **User Type:** Archivist, Curator, or Outreach Programmer
+**User Type:** Archivist, Curator, or Outreach Programmer
 
 ---
 
@@ -77,14 +75,14 @@ By enabling place-based retrieval at scale, this approach would support screenin
 
 ---
 
-## 🏷️ Place-based search and retrieval
+🏷️ Place-based search and retrieval
 
-## 🎯 Narrative  
+🎯 Narrative  
 As a curator or programmer planning a screening or developing a themed season for a specific community, I want to search the archive so that I can quickly identify relevant material that might be related to a particular town or region, even when items are not explicitly labelled.
 
 ---
 
-## 📌 Scenarios
+📌 Scenarios
 
 🟩 **Scenario 1 — Detecting landmarks using reference data**  
 Identify locations in video by comparing frames with known landmark images.
@@ -97,11 +95,9 @@ Enable map-based searching to retrieve content linked to specific places.
 
 ---
 
----
-
 # 🟦 **USE CASE 3 — Automated Audio Description of Historical Material**
 
-### **User Type:** Outreach Programmer, Accessibility Lead, or Archivist
+**User Type:** Outreach Programmer, Accessibility Lead, or Archivist
 
 ---
 
@@ -121,25 +117,23 @@ This approach would also allow archives to evaluate how automated description co
 
 ---
 
-## 🏷️ Automated audio description of historical material
+🏷️ Automated audio description of historical material
 
-## 🎯 Narrative  
+🎯 Narrative  
 As a programmer or outreach lead, I want to make archive material accessible to visually impaired audiences, so that they can benefit from the archive’s collections.
 
 ---
 
-## 📌 Scenarios
+📌 Scenarios
 
 🟩 **Scenario 1 — Automated audio description generation**  
 Generate draft audio descriptions using AI tools, with human review and refinement.
 
 ---
 
----
-
 # 🟦 **USE CASE 4 — Interfaces for Algorithmic Editing and Creative Re-use**
 
-### **User Type:** Archivist / Collections Manager
+**User Type:** Archivist / Collections Manager
 
 ---
 
@@ -155,14 +149,14 @@ Introducing automated systems for capture, metadata generation, and rights taggi
 
 ---
 
-## 🏷️ Interfaces for algorithmic editing and creative re-use
+🏷️ Interfaces for algorithmic editing and creative re-use
 
-## 🎯 Narrative  
+🎯 Narrative  
 As an archivist responsible for collection development and digital preservation, I want to identify, acquire, and catalogue born-digital video content so that the archive remains relevant, representative, and future-proofed.
 
 ---
 
-## 📌 Scenarios
+📌 Scenarios
 
 🟩 **Scenario 1 — Automated discovery of born-digital content**  
 Identify candidate videos using keywords, creators, or geographic filters.
