@@ -34,71 +34,27 @@ The scale of the backlog is significant. One archive reported more than **4,000 
 
 Automated segmentation tools, particularly those using visual separator detection and human-in-the-loop review, offer a promising solution. Where clips lack clear boundaries, alignment with external metadata (e.g., spreadsheets) may support semi-automated cuts. Training models on representative samples would allow scaling across collections and broadcaster styles, turning currently stranded content into accessible, searchable assets.
 
+![alt]("C:\Users\Kirsty Warner\OneDrive\Music\Pictures\Segmentation.png")
+
 ---
 
-## 🏷️ **Semantic segmentation at scale**
+## 🏷️ Semantic segmentation at scale
 
 ## 🎯 Narrative  
 As a collections manager at a film and television archive that participated in the Heritage 2022 project, I want to transform a large number of H2022 digitised videotapes into a useful collection for our users.
 
 ---
 
-# 📌 Acceptance Criteria & Scenarios
+## 📌 Scenarios
 
----
+🟩 **Scenario 1 — Traditional computer vision–based segmentation**  
+Automatically detect separators to define clip boundaries.
 
-## 🟩 Scenario 1 — Traditional computer vision–based segmentation  
-### **Automatically detect separators to define clip boundaries**
+🟦 **Scenario 2 — Metadata-alignment-based segmentation**  
+Segment content without consistent visual separators.
 
-**Given**  
-- an H2022 videotape (video file, ~45 minutes long) containing multiple clips (e.g., news rushes, stories, programmes),  
-- and a limited set of recurring visual indicators (e.g., black frames, idents, programme plates) between segments,
-
-**When**  
-- the archivist or technical specialist runs a semantic segmentation tool or method to process the input video,
-
-**Then**  
-- it detects potential boundaries and outputs a list of candidate segments,  
-- and the archivist is able to validate or adjust these segments through a human-in-the-loop workflow,  
-- and validation includes identifying where separators are missing or historically inconsistent.
-
-**Note:**  
-Consistency of separators in time and across archives is key to making this process feasible as a detection problem.
-
----
-
-## 🟦 Scenario 2 — Metadata-alignment-based segmentation  
-### **Segment content without consistent visual separators**
-
-**Given**  
-- a long-form video where some metadata exists at the clip/story level but alignment and accuracy are unreliable,  
-- and the video may contain segments that are duplicated, missing, or out of order,
-
-**When**  
-- the system uses LVM models to caption content and match it to spreadsheet descriptions,
-
-**Then**  
-- the system suggests candidate matches between video and metadata records,  
-- and the archivist can review and confirm or adjust these matches.
-
-**Note:**  
-This frames the task as an alignment problem rather than a separator-detection problem.
-
----
-
-## 🟨 Scenario 3 — LVM-based semi-automated segmentation
-
-**Given**  
-- inconsistent or inaccurate input files and metadata,  
-- and the scale of the target material,
-
-**When**  
-- a generalist video understanding model is used to perform automated video segmentation and summarisation,
-
-**Then**  
-- the archivist can focus on validating the outputs of automated segmentation.
-
-This scenario shifts the focus from crafting a custom detector or aligning with existing metadata to a semi-automated system that relies on expert validation at the output stage.
+🟨 **Scenario 3 — LVM-based semi-automated segmentation**  
+Use generalist models to generate segments with archivist validation.
 
 ---
 
@@ -124,59 +80,23 @@ By enabling place-based retrieval at scale, this approach would support screenin
 
 ---
 
-## 🏷️ **Place-based search and retrieval**
+## 🏷️ Place-based search and retrieval
 
 ## 🎯 Narrative  
-As a curator or programmer planning a screening or developing a themed season for a specific community, I want to search the archive so that I can quickly identify relevant material that might be related to a particular town or region, even when the archive items are not explicitly labeled or tagged with geographical information.
+As a curator or programmer planning a screening or developing a themed season for a specific community, I want to search the archive so that I can quickly identify relevant material that might be related to a particular town or region, even when items are not explicitly labelled.
 
 ---
 
-# 📌 Acceptance Criteria & Scenarios
+## 📌 Scenarios
 
----
+🟩 **Scenario 1 — Detecting landmarks using reference data**  
+Identify locations in video by comparing frames with known landmark images.
 
-## 🟩 Scenario 1 — Detecting landmarks in video using external reference data
+🟦 **Scenario 2 — Metadata enrichment through feedback**  
+Allow curators to validate matches and improve metadata over time.
 
-**Given**  
-- a collection of digital videos with sparse place-based metadata,  
-- and a list of reference images from different sources (e.g. WikiData, Web Search, Google Maps) for top landmarks in a town or village,
-
-**When**  
-- the system compares video frames with a list of top *n* visual references for a location,
-
-**Then**  
-- it identifies candidate segments containing visual matches to known landmarks,  
-- and presents these candidate segments in a format suitable for curator inspection.
-
----
-
-## 🟦 Scenario 2 — Feedback mechanism to enrich metadata
-
-**Given**  
-- a video segment positively identified as containing a landmark (e.g. a town hall or statue verified by a curator),  
-- and an associated record for that item,
-
-**When**  
-- the curator or programmer validates the match,
-
-**Then**  
-- the system updates the record tags in the archive’s system,  
-- and creates a structured process for incremental enrichment through expert user search and validation.
-
----
-
-## 🟨 Scenario 3 — Geo-search interface
-
-**Given**  
-- an outreach programmer preparing a screening or season (e.g. for a rural or remote audience),  
-- and a user interface that allows a curator to search in a map,
-
-**When**  
-- the user inputs a location,
-
-**Then**  
-- the system searches relevant images, text, and sound that might be related to that place in the archive,  
-- and outputs a series of candidate shots for the curator to validate and select from.
+🟨 **Scenario 3 — Geo-search interface**  
+Enable map-based searching to retrieve content linked to specific places.
 
 ---
 
@@ -204,31 +124,17 @@ This approach would also allow archives to evaluate how automated description co
 
 ---
 
-## 🏷️ **Automated audio description of historical material**
+## 🏷️ Automated audio description of historical material
 
 ## 🎯 Narrative  
-As a programmer or public outreach lead, I want to make archive material accessible to visually impaired audiences, so that they can benefit too from the archive’s holdings and collections.
+As a programmer or outreach lead, I want to make archive material accessible to visually impaired audiences, so that they can benefit from the archive’s collections.
 
 ---
 
-# 📌 Acceptance Criteria & Scenarios
+## 📌 Scenarios
 
----
-
-## 🟩 Scenario 1: Automated Audio Description
-
-**Given**  
-- a digital video file as input,  
-- and contextual information about the video, including existing metadata and curatorial/programmer’s input,  
-- and a specialist AD generative model,
-
-**When**  
-- the system produces an automated AD track,
-
-**Then**  
-- the programmer can preview the description alongside the video,  
-- and choose whether to accept, edit, regenerate, or reject the generated output,  
-- and/or the programmer enables the evaluation of the generated output with a live audience, ideally with a control group.
+🟩 **Scenario 1 — Automated audio description generation**  
+Generate draft audio descriptions using AI tools, with human review and refinement.
 
 ---
 
@@ -252,46 +158,19 @@ Introducing automated systems for capture, metadata generation, and rights taggi
 
 ---
 
-## 🏷️ Title  
-**Interfaces for algorithmic editing and creative re-use**
+## 🏷️ Interfaces for algorithmic editing and creative re-use
 
 ## 🎯 Narrative  
-As an archivist responsible for collection development and digital preservation,  
-I want to identify, acquire, and catalogue born-digital video content (e.g. YouTube, TikTok, livestreams),  
-So that the archive can remain relevant, representative, and future-proofed for researchers and the public.
+As an archivist responsible for collection development and digital preservation, I want to identify, acquire, and catalogue born-digital video content so that the archive remains relevant, representative, and future-proofed.
 
 ---
 
-# 📌 Acceptance Criteria & Scenarios
+## 📌 Scenarios
 
----
+🟩 **Scenario 1 — Automated discovery of born-digital content**  
+Identify candidate videos using keywords, creators, or geographic filters.
 
-## 🟩 Scenario 1: Generate audio description using AI models
-
-**Given**  
-- a set of keywords, creators, or geographic filters (e.g. location tags or hashtags),  
-- and access to public APIs or scraping tools,
-
-**When**  
-- the system scans platforms like YouTube or TikTok,
-
-**Then**  
-- it flags candidate videos for acquisition,  
-- and generates basic metadata (e.g. title, upload date, tags) for review.
-
----
-
-## 🟦 Scenario 2: Assign archival metadata and ensure sustainable access
-
-**Given**  
-- a collected born-digital video,  
-- and limited or user-generated metadata,
-
-**When**  
-- the content is ingested into the archive,
-
-**Then**  
-- the system applies a metadata framework suitable for non-broadcast material,  
-- and stores preservation and access copies with clear provenance and licensing metadata.
+🟦 **Scenario 2 — Metadata generation and ingestion**  
+Generate and apply metadata to support preservation and access.
 
 ---
