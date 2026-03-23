@@ -31,7 +31,7 @@ The scale of the backlog is significant. One archive reported more than **4,000 
 
 Automated segmentation tools, particularly those using visual separator detection and human-in-the-loop review, offer a promising solution. Where clips lack clear boundaries, alignment with external metadata (e.g., spreadsheets) may support semi-automated cuts. Training models on representative samples would allow scaling across collections and broadcaster styles, turning currently stranded content into accessible, searchable assets.
 
-![alt]("C:\Users\Kirsty Warner\OneDrive\Music\Pictures\Segmentation.png")
+![alt]("https://emckclac.sharepoint.com/:i:/r/sites/AHkdl/Shared%20Documents/Intelligent%20Systems%20for%20Screen%20Archives%20-%20exploring%20AI%20technologies%20through%20user-centred%20interaction%20in%20audiovisual%20archives/EXTERNAL/1.%20Project%20Management%20%26%20Administration/25th%20March%20ISSA%20Demonstrator%20Event/Use%20Cases%20Pictures/[Segmentation.png](https://emckclac.sharepoint.com/:i:/r/sites/AHkdl/Shared%20Documents/Intelligent%20Systems%20for%20Screen%20Archives%20-%20exploring%20AI%20technologies%20through%20user-centred%20interaction%20in%20audiovisual%20archives/EXTERNAL/1.%20Project%20Management%20%26%20Administration/25th%20March%20ISSA%20Demonstrator%20Event/Use%20Cases%20Pictures/Segmentation.png?csf=1&web=1&e=ckDCGS)?csf=1&web=1&e=ckDCGS")
 
 ---
 
