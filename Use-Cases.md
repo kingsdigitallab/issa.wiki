@@ -9,15 +9,12 @@ Each use case reflects what partners told us in interviews, including direct quo
 The following example focuses on one of the most widespread challenges for archives today: **making long-form, minimally catalogued video files discoverable through automated or semi-automated segmentation.**
 
 ---
----
 
 # 🟦 **USE CASE 1 — Semantic Segmentation at Scale**
 
-### **User Type:** Collections manager / archivist
+**User Type:** Collections manager / archivist  
 
----
-
-## 👤 USER TYPE #1 (Collections manager / archivist)
+👤 **User Context (Collections manager / archivist)**
 
 As an archivist or technician working with long-form digitised content, one of the most pressing challenges is making compilation footage usable, searchable, and visible to the public. Heritage 2022 focused on the preservation of vulnerable collections.
 
