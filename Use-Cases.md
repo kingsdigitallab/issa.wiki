@@ -31,7 +31,7 @@ The scale of the backlog is significant. One archive reported more than **4,000 
 
 Automated segmentation tools, particularly those using visual separator detection and human-in-the-loop review, offer a promising solution. Where clips lack clear boundaries, alignment with external metadata (e.g., spreadsheets) may support semi-automated cuts. Training models on representative samples would allow scaling across collections and broadcaster styles, turning currently stranded content into accessible, searchable assets.
 
-![alt]("https://emckclac.sharepoint.com/:i:/r/sites/AHkdl/Shared%20Documents/Intelligent%20Systems%20for%20Screen%20Archives%20-%20exploring%20AI%20technologies%20through%20user-centred%20interaction%20in%20audiovisual%20archives/EXTERNAL/1.%20Project%20Management%20%26%20Administration/25th%20March%20ISSA%20Demonstrator%20Event/Use%20Cases%20Pictures/[Segmentation.png](https://emckclac.sharepoint.com/:i:/r/sites/AHkdl/Shared%20Documents/Intelligent%20Systems%20for%20Screen%20Archives%20-%20exploring%20AI%20technologies%20through%20user-centred%20interaction%20in%20audiovisual%20archives/EXTERNAL/1.%20Project%20Management%20%26%20Administration/25th%20March%20ISSA%20Demonstrator%20Event/Use%20Cases%20Pictures/Segmentation.png?csf=1&web=1&e=ckDCGS)?csf=1&web=1&e=ckDCGS")
+<img width="576" height="220" alt="Segmentation" src="https://github.com/user-attachments/assets/f0bf0f14-a778-416f-b796-0eddbd1e653d" />
 
 ---
 
@@ -72,6 +72,8 @@ This challenge is widespread. Archivists described relying on visual clues and l
 Technically, this use case builds on emerging practices already under consideration in several institutions. Interviewees mentioned exploring “visual similarity analysis on parts of the archive” and linking video content to still image collections to improve identification (01.05.2025). The proposed solution involves comparing video frames with open-source landmark images, such as those from WikiData or Google Image Search, to detect candidate locations. These would then be flagged for curator validation and used to enrich metadata records.
 
 By enabling place-based retrieval at scale, this approach would support screenings, exhibitions, and local history projects. It would also improve discoverability for community users and researchers, opening up large volumes of underused content and enhancing the social and educational value of screen archives.
+
+<img width="576" height="408" alt="search based" src="https://github.com/user-attachments/assets/a8aa3277-ed3e-4602-bf8e-90169136a31b" />
 
 ---
 
@@ -115,6 +117,8 @@ This kind of narrative/emotional description is appealing to researchers in the 
 
 This approach would also allow archives to evaluate how automated description compares with human-produced alternatives, explore audience preferences, and ensure any gaps or issues with machine-generated audio descriptions are identified promptly. Given the wider policy context around inclusive cultural provision, introducing AI-based workflows for accessibility would represent a meaningful step forward.
 
+<img width="576" height="472" alt="Automated audip" src="https://github.com/user-attachments/assets/30552e14-874f-4f5a-9730-afc3de9b1da8" />
+
 ---
 
 🏷️ Automated audio description of historical material
@@ -146,6 +150,9 @@ Multiple archive representatives confirmed that born-digital video content is bo
 Several institutions acknowledged that these gaps also extend to independent or user-generated digital content, where rights management and metadata are more complex. A participant in one discussion stressed that the lack of standardised ingest or description frameworks for these videos means they often remain outside the archival domain, even when they are clearly of historical or regional significance (14.05.2025). One archivist noted the irony of having “stranded content” that is discoverable but not preserved, and vice versa, material that is preserved but not discoverable (02.05.2025).
 
 Introducing automated systems for capture, metadata generation, and rights tagging would help archives meet evolving expectations around relevance, diversity, and inclusivity. It would also align with long-term preservation goals by establishing clear provenance and access protocols for digital-native materials that are currently at risk of disappearing.
+
+
+<img width="720" height="236" alt="generating" src="https://github.com/user-attachments/assets/2f203c22-9bfd-44d9-9b91-de9b8ed55386" />
 
 ---
 
