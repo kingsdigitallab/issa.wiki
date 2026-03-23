@@ -10,11 +10,11 @@ The following example focuses on one of the most widespread challenges for archi
 
 ---
 
-# 🟦 **USE CASE 1 — Semantic Segmentation at Scale**
+# 🟦 USE CASE 1 — Semantic Segmentation at Scale
 
-**User Type:** Collections manager / archivist  
+## 👤 USER TYPE #1 (Collections manager / archivist)
 
-👤 **User Context (Collections manager / archivist)**
+User type: Collections manager / archivist
 
 As an archivist or technician working with long-form digitised content, one of the most pressing challenges is making compilation footage usable, searchable, and visible to the public. Heritage 2022 focused on the preservation of vulnerable collections.
 
@@ -35,14 +35,14 @@ Automated segmentation tools, particularly those using visual separator detectio
 
 ---
 
-## 🏷️ Semantic segmentation at scale
+🏷️ Semantic segmentation at scale
 
-## 🎯 Narrative  
+🎯 Narrative  
 As a collections manager at a film and television archive that participated in the Heritage 2022 project, I want to transform a large number of H2022 digitised videotapes into a useful collection for our users.
 
 ---
 
-## 📌 Scenarios
+📌 Scenarios
 
 🟩 **Scenario 1 — Traditional computer vision–based segmentation**  
 Automatically detect separators to define clip boundaries.
