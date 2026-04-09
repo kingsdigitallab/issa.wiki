@@ -10,6 +10,6 @@ Welcome to the ISSA wiki!
 
 🎞️ Recording of the Demonstrator (2026)
 
-[![ISSA_townhall](https://github.com/user-attachments/assets/74576fce-4a2e-41c7-931f-57d45888fe51)](https://media.kcl.ac.uk/media/ISSA+Demonstrator+2026/1_elvy2z9u)
+[![ISSA_townhall](https://github.com/kingsdigitallab/issa/blob/main/docs/Screenshot%20from%202026-04-09%2019-10-08.png)](https://media.kcl.ac.uk/media/ISSA+Demonstrator+2026/1_elvy2z9u)
 
 
