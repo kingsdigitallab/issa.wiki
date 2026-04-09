@@ -1,5 +1,7 @@
 > **Status:** Year 1 development complete (March 2026). Year 2 development and AIMS workshop integration in progress.
 
+[![ISSA_townhall](https://github.com/kingsdigitallab/issa/blob/main/docs/Screenshot%20from%202026-04-09%2019-10-08.png)](https://media.kcl.ac.uk/media/ISSA+Demonstrator+2026/1_elvy2z9u)
+
 The DEERIN prototype (Data Exploration, Enrichment, Retrieval and Interaction) is structured as a set of four chained minimum viable products (MVPs). Each MVP addresses a distinct use case drawn from research with UK moving image archive partners, and together they form a modular pipeline for AI-assisted workflows useful to moving image archives.
 
 ## Why MVPs?
