@@ -115,3 +115,4 @@ Development priorities for Year 2 will be shaped by this feedback in dialogue wi
 
 - [FrameSense](https://github.com/kingsdigitallab/framesense) — pre-processing tool used across MVP 2 and other pipelines
 - [Technology Review](https://github.com/kingsdigitallab/issa/wiki) — survey of AI tools and methods informing prototype design
+- [Use cases](https://github.com/kingsdigitallab/issa/wiki/Use-Cases) ― real challenges faced by archivists, technicians, and users across national and regional archives in the UK
