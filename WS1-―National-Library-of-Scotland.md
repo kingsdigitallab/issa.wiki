@@ -10,13 +10,13 @@ This is the first workshop in the ISSA AIMS (AI for Media Sandbox) series, desig
 * For a rigorous quantitative evaluation on a subset of annotated examples see [this file](https://github.com/kingsdigitallab/issa/blob/main/workshops/ws1/catalogue/eval_predictions_v2.py).
 
 ## Workshop activities
-- Overview of the project, its objectives and the specific segmentation tasks.
-- Initial exploration of the outputs: KCL processed 385 files ≈ 240hrs of video material, identifying 1,975 programmes, and 9,015 segments within these programmes, plus targeted metadata fields.
-- Detailed presentation of the processing pipeline, including specific models, tools and processes, hardware, and ~0.72 ratio to real time.
-- Deep-dive qualitative analysis of specific video files (5 files in total), evaluated against the existing and predicted segments and metadata.
-- Presentation and discussion of NLS Moving Image Archive controlled vocabulary, evolution, current use and plans for increased alignment with international standards.
-- Presentation and discussion of NLS metadata enrichment evaluation tool, including entity detection and geo-location.
-- Handover of the processed materials, reflection and discussion on next steps and future plans.
+1. Overview of the project, its objectives and the specific segmentation tasks.
+2. Initial exploration of the outputs: KCL processed 385 files ≈ 240hrs of video material, identifying 1,975 programmes, and 9,015 segments within these programmes, plus targeted metadata fields.
+3. Detailed presentation of the processing pipeline, including specific models, tools and processes, hardware, and ~0.72 ratio to real time.
+4. Deep-dive qualitative analysis of specific video files (5 files in total), evaluated against the existing and predicted segments and metadata.
+5. Presentation and discussion of NLS Moving Image Archive controlled vocabulary, evolution, current use and plans for increased alignment with international standards.
+6. Presentation and discussion of NLS metadata enrichment evaluation tool, including entity detection and geo-location.
+7. Handover of the processed materials, reflection and discussion on next steps and future plans.
 
 ## Key findings
 - **The local-first open-weights VLM approach is possible**. The proposed ISSA pipeline is viable for targeted segmentation tasks and metadata creation and extraction at scale. Though promising, one of the main challenges is a significant up-front resource cost for setting a stable processing pipeline, capable of producing consistent and reproducible results. Identifying a suitable combination of hardware, model, settings, inference engine, and pre-processing tooling, is time consuming and requires systematic technical experimentation and specific content heuristics. However, once this initial investment is place, the approach does work at scale. This first pass shows that the project's target of processing ~1000 files from five archives is feasible in ~500 GPU hours.
