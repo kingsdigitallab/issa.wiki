@@ -31,6 +31,7 @@ This is the first workshop in the ISSA AIMS (AI for Media Sandbox) series, desig
 - Liam Paterson, Curator
 - Kay Foubister, Curator
 - Gordon Nicol, Software Developer
+
 **KCL**
 - [Daniel Chávez Heras](https://movingpixel.net/) (PI)
 - [Geoffroy Noël](https://www.kcl.ac.uk/people/geoffroy-noel) (Senior Research Software Engineer, King's Digital Lab)
