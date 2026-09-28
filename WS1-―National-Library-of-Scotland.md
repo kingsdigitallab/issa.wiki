@@ -1,7 +1,7 @@
 # Workshop 1 ― National Library of Scotland
 
-25 September 2026
-Kelvin Hall, Glasgow
+> 25 September 2026
+> Kelvin Hall, Glasgow
 
 This is the first workshop in the ISSA AIMS (AI for Media Sandbox) series, designed in collaboration with NLS to discuss the results of the first round of outputs from the [DEERIN blueprint](https://github.com/kingsdigitallab/issa/wiki/DEERIN-Prototypes) prototype.
 
