@@ -5,7 +5,7 @@
 
 This is the first workshop in the ISSA AIMS (AI for Media Sandbox) series, designed in collaboration with NLS to discuss the results of the first round of outputs from the [DEERIN blueprint](https://github.com/kingsdigitallab/issa/wiki/DEERIN-Prototypes) prototype.
 
-* To dive directly into the technical documentation go to: https://github.com/kingsdigitallab/issa/tree/main/workshops/ws1
+* To dive directly into the technical documentation go to [WS1 README](https://github.com/kingsdigitallab/issa/tree/main/workshops/ws1)
 * For a high-level analysis of the outputs see [this interactive analysis page](https://kingsdigitallab.github.io/issa/workshops/ws1/issa_ws1.html). 
 * For a rigorous quantitative evaluation on a subset of annotated examples see [this file](https://github.com/kingsdigitallab/issa/blob/main/workshops/ws1/catalogue/eval_predictions_v2.py).
 
