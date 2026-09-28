@@ -22,8 +22,7 @@ This is the first workshop in the ISSA AIMS (AI for Media Sandbox) series, desig
 - **Identifying high-quality errors**. There is broad agreement on evaluating system (and human) outputs within a margin of error. The tolerance for this margin largely depends on how the outputs are used and presented to specific audiences. However the type and quality of errors is just as important; to understand how and why the system fails is highly valuable knowledge that requires innovation in human processes of evaluation, interfaces for inspection and documentation, and more expressive benchmarks.
 
 ## Attendees
-
-### NLS
+**NLS**
 - Alistair Bell, Head of Moving Image, Sound and Music
 - Rob Cawston. Director of Digital and Service Transformation
 - Alison Stevenson, Director of Collections, Access and Research
@@ -32,8 +31,7 @@ This is the first workshop in the ISSA AIMS (AI for Media Sandbox) series, desig
 - Liam Paterson, Curator
 - Kay Foubister, Curator
 - Gordon Nicol, Software Developer
-
-### KCL
+**KCL**
 - [Daniel Chávez Heras](https://movingpixel.net/) (PI)
 - [Geoffroy Noël](https://www.kcl.ac.uk/people/geoffroy-noel) (Senior Research Software Engineer, King's Digital Lab)
 - [Paul Caton](https://www.kcl.ac.uk/people/paul-caton-1) (Senior Research Software Analyst & Deputy Director, King's Digital Lab)
