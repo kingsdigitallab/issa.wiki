@@ -24,16 +24,16 @@ This is the first workshop in the ISSA AIMS (AI for Media Sandbox) series, desig
 ## Attendees
 
 ### NLS
-Alistair Bell, Head of Moving Image, Sound and Music
-Rob Cawston. Director of Digital and Service Transformation
-Alison Stevenson, Director of Collections, Access and Research
-Mike Saunders, Library Systems Officer
-Ann Cameron, Curator
-Liam Paterson, Curator
-Kay Foubister, Curator
-Gordon Nicol, Software Developer
+- Alistair Bell, Head of Moving Image, Sound and Music
+- Rob Cawston. Director of Digital and Service Transformation
+- Alison Stevenson, Director of Collections, Access and Research
+- Mike Saunders, Library Systems Officer
+- Ann Cameron, Curator
+- Liam Paterson, Curator
+- Kay Foubister, Curator
+- Gordon Nicol, Software Developer
 
 ### KCL
-[Daniel Chávez Heras](https://movingpixel.net/) (PI)
-[Geoffroy Noël](https://www.kcl.ac.uk/people/geoffroy-noel) (Senior Research Software Engineer, King's Digital Lab)
-[Paul Caton](https://www.kcl.ac.uk/people/paul-caton-1) (Senior Research Software Analyst & Deputy Director, King's Digital Lab)
+- [Daniel Chávez Heras](https://movingpixel.net/) (PI)
+- [Geoffroy Noël](https://www.kcl.ac.uk/people/geoffroy-noel) (Senior Research Software Engineer, King's Digital Lab)
+- [Paul Caton](https://www.kcl.ac.uk/people/paul-caton-1) (Senior Research Software Analyst & Deputy Director, King's Digital Lab)
