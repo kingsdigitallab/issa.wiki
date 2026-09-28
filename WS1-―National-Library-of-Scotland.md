@@ -5,7 +5,10 @@ Kelvin Hall, Glasgow
 
 This is the first workshop in the ISSA AIMS (AI for Media Sandbox) series, designed in collaboration with NLS to discuss the results of the first round of outputs from the [DEERIN blueprint](https://github.com/kingsdigitallab/issa/wiki/DEERIN-Prototypes) prototype.
 
-## Activities
+To dive directly into the technical documentation go to: https://github.com/kingsdigitallab/issa/tree/main/workshops/ws1
+For a high-level analysis of the outputs see [this interactive analysis page](https://kingsdigitallab.github.io/issa/workshops/ws1/issa_ws1.html). For a rigorous quantitative evaluation on a subset of annotated examples see [this file](https://github.com/kingsdigitallab/issa/blob/main/workshops/ws1/catalogue/eval_predictions_v2.py).
+
+## Workshop activities
 - Overview of the project, its objectives and the specific segmentation tasks.
 - Initial exploration of the outputs: KCL processed 385 files ≈ 240hrs of video material, identifying 1,975 programmes, and 9,015 segments within these programmes, plus targeted metadata fields.
 - Detailed presentation of the processing pipeline, including specific models, tools and processes, hardware, and ~0.72 ratio to real time.
@@ -14,7 +17,7 @@ This is the first workshop in the ISSA AIMS (AI for Media Sandbox) series, desig
 - Presentation and discussion of NLS metadata enrichment evaluation tool, including entity detection and geo-location.
 - Handover of the processed materials, reflection and discussion on next steps and future plans.
 
-## Key learning
+## Key findings
 - **The local-first open-weights VLM approach is possible**. The proposed ISSA pipeline is viable for targeted segmentation tasks and metadata creation and extraction at scale. Though promising, one of the main challenges is a significant up-front resource cost for setting a stable processing pipeline, capable of producing consistent and reproducible results. Identifying a suitable combination of hardware, model, settings, inference engine, and pre-processing tooling, is time consuming and requires systematic technical experimentation and specific content heuristics. However, once this initial investment is place, the approach does work at scale. This first pass shows that the project's target of processing ~1000 files from five archives is feasible in ~500 GPU hours.
 - **Intermediate outputs can be useful byproducts**. Transcriptions and subtitles for example, which KCL produced as part of the processing pipeline, can be "piped out" and be useful for archives as separate outputs. This adds value to the design of the system but created additional storage needs that we had not initially accounted for.
 - **A narrow combination of new and existing tasks**. This first round of processing covers existing cataloging tasks that archives do not have the capacity or resource to perform at scale (title-level segmentation and description), as well as new tasks that are only possible through machine processing (granular segmentation and metadata extraction at scale). This approach is narrow in scope but the progressive approach from replicating what exists to creating what doesn't scaffolds interpretability and ultimately trust.
