@@ -1,5 +1,3 @@
-# Workshop 1 ― National Library of Scotland
-
 > 25 September 2026
 > Kelvin Hall, Glasgow
 
