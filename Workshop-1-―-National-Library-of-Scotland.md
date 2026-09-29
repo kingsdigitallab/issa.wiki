@@ -10,7 +10,7 @@ This is the first workshop in the ISSA AIMS (AI for Media Sandbox) series, desig
 
 ## Workshop activities
 1. Overview of the project, its objectives and the specific segmentation tasks.
-2. Initial exploration of the outputs: KCL processed 385 files ≈ 240hrs of video material, identifying 1,975 programmes, and 9,015 segments within these programmes, plus targeted metadata fields. See this [analysis](https://kingsdigitallab.github.io/issa/workshops/ws1/issa_ws1.html) page for more details.
+2. Initial exploration of the outputs: KCL processed 385 files ≈ 240hrs of video material, identifying 1,975 programmes, and 9,015 segments within these programmes, plus targeted metadata fields. See the interactive analysis page linked above for more details.
 3. Detailed presentation of the processing pipeline, including specific models, tools and processes, hardware, and ~0.72 ratio to real time.
 4. Deep-dive qualitative analysis of specific video files (5 files in total), evaluated against the existing and predicted segments and metadata.
 5. Presentation and discussion of NLS Moving Image Archive controlled vocabulary, evolution, current use and plans for increased alignment with international standards.
