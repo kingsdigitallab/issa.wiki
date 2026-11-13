@@ -37,9 +37,9 @@ NWFA shared 400 video files in two deliberately different batches, at opposite e
 
 ![The volume of the collection](https://movingpixel.net/assets/images/ISSA/NWFA_WS2_manytapes.jpg)
 
-**The label problem.** NWFA has flagged that a printing error in the barcodes means the label transcription in the Channel M metadata does not match the tape content. The label is the *only* content description these 200 files have; if it cannot be trusted, the files are effectively unreachable. Before any segmentation work, this is a practical problem to solve: can machine-generated description, which never sees the label, measure and repair the mismatch?
-
 ![The label transcription, as recorded](https://movingpixel.net/assets/images/ISSA/NWFA_WS2_label.jpg)
+
+**The label problem.** NWFA has flagged that a printing error in the barcodes means the label transcription in the Channel M metadata does not match the tape content. The label is the *only* content description these 200 files have; if it cannot be trusted, the files are effectively unreachable. Before any segmentation work, this is a practical problem to solve: can machine-generated description, which never sees the label, measure and repair the mismatch?
 
 The asymmetry shows in duration: the Film & Video material runs to 44.6 hours in total (43.7 in the catalogue — data audit page, section 8), while Channel M carries no durations in its metadata at all, and its delivered files run to 93.4 hours. The pattern is consistent with our conversations with the other ISSA archives: a minority of very well-described material, and a growing amount of material with little or no description that is outpacing cataloguing efforts.
 
