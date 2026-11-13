@@ -8,7 +8,7 @@ This is the second workshop in the ISSA AIMS (AI for Media Sandbox) series, desi
 * To dive directly into the technical documentation specific to this workshop, go to the [WS2 README](https://github.com/kingsdigitallab/issa/tree/main/workshops/ws2).
 * For a high-level, interactive data audit of everything that was processed — inputs, label matching, segmentation, metadata, and the annotation results — see [this page](https://kingsdigitallab.github.io/issa/workshops/ws2/issa_ws2_nwfa.html) (The analysis of the manual annotation exercise is section 9).
 
-Information used for the summary below was compiled using [ARC-AI Hub](https://docs.er.kcl.ac.uk/CREATE/ai_hub/) via [OpenCode](https://opencode.ai/) and reviewed by [Daniel Chávez Heras](https://movingpixel.net/).
+Information used for the summary below was compiled with [OpenCode](https://opencode.ai/) (Qwen3.8-27B, served through [ARC AI Hub](https://docs.er.kcl.ac.uk/CREATE/ai_hub/)) and reviewed by [Daniel Chávez Heras](https://movingpixel.net/).
 
 ## Workshop activities
 1. Overview of the project, of the machine-cultivated archive concept, and of the specific tasks for the workshop (DCH).
