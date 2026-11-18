@@ -93,7 +93,6 @@ The ethics session was facilitated by NWFA, and the younger members of staff —
 **North West Film Archive**
 - Nick Gladden
 - Will McTaggart
-- Rachel Conroy
 - Una Phillips
 - Abbie Brennan
 - Nicole Peeters
